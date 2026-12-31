@@ -10,4 +10,8 @@ app.use("/api", userRouter)
 app.get("/", (req, res) => {res.send("Welcome to Users DataBase!")})
 
 app.use((req, res) => {res.status(404).send("Not found!")})
-app.listen(8800, () => {console.log("Server running on port 8800")})
+const PORT = process.env.PORT || 8800
+
+app.listen(PORT, () => {
+    console.log(`Server running on port ${PORT}`)
+})
