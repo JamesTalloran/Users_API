@@ -1,7 +1,7 @@
 {
     "scripts": {
-        "start": "node product.js",
-        "dev": "nodemon product.js"
+        "start": "node user.js",
+        "dev": "nodemon user.js"
     },
     "dependencies": {
         "bcrypt": "^6.0.0",
