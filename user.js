@@ -1,7 +1,12 @@
 const express = require("express")
+const cors = require("cors")
 const userRouter = require("./routes/userRoutes")
 const mongooseDB = require("./config/db")
 const app = express()
+
+app.use(cors({
+    origin: "http://localhost:5173"
+}))
 
 app.use(express.json())
 mongooseDB()
